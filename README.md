@@ -2,7 +2,7 @@
 # ✅ Check-list TodoApp – Montée en Compétence React
 
 ## 🚀 Phase 1 – Fondations React (Core)
-- [ ] Initialiser un projet React avec Vite (JS ou TS)
+- [x] Initialiser un projet React avec Vite (JS ou TS)
 - [ ] Créer un composant `TodoApp`
 - [ ] Afficher une liste de tâches
 - [ ] Ajouter une tâche via un formulaire contrôlé
